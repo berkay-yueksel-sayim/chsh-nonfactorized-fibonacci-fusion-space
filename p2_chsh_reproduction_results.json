@@ -1,0 +1,58 @@
+{
+  "D": 13,
+  "words": {
+    "a": [
+      3,
+      3,
+      2,
+      -4,
+      -4,
+      -4
+    ],
+    "ap": [
+      -1,
+      -2,
+      4,
+      -4,
+      4,
+      -4
+    ],
+    "b": [
+      -5,
+      5,
+      7,
+      -7,
+      -7,
+      6
+    ],
+    "bp": [
+      -4,
+      -6,
+      -4,
+      -7,
+      7,
+      -6
+    ]
+  },
+  "reference_state": "(x1..x6)=(tau,...,tau), x7=1",
+  "correlators": {
+    "E_ab": 0.9736887650071511,
+    "E_abp": 0.7244651700109362,
+    "E_apb": 1.0000000000000004,
+    "E_apbp": -0.708203932499369
+  },
+  "S": 3.406357867517457,
+  "bell_operator_norm": 3.670332320021376,
+  "consistency": {
+    "1_unitarity": "pass",
+    "1_unitarity_max_dev": 5.551115123125783e-17,
+    "2_yang_baxter_max": 3.2205941715415574e-16,
+    "3_distant_commutator_max": 1.1102230246251565e-16,
+    "4_dimension_D": 13,
+    "5_MB_is_minus_I": true,
+    "6_sigma4_MA_commutator_opnorm": 1.5723027555148468,
+    "7_bipartite_control_norm": 2.0000000000000018,
+    "9_xu_three_copy_control": 2.632862008901391,
+    "8_kinematic_vs_operator_S": 0.0
+  }
+}
