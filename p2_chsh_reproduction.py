@@ -30,7 +30,7 @@ commutators, D = 13, M_B = -I, the sigma_4 commutator anchor, the bipartite
 sigma_4-free control ||B|| = 2, kinematic-vs-operator S equivalence, and the
 Xu/Ye/You three-copy positive control 2.633).
 """
-import itertools, json
+import itertools, json, os
 import numpy as np
 
 phi = (1 + np.sqrt(5)) / 2
@@ -173,6 +173,8 @@ if __name__ == "__main__":
                reference_state="(x1..x6)=(tau,...,tau), x7=1",
                correlators=dict(E_ab=Eab, E_abp=Eabp, E_apb=Eapb, E_apbp=Eapbp),
                S=S, bell_operator_norm=normB, consistency=res)
-    with open("p2_chsh_reproduction_results.json", "w") as f:
+    here = os.path.dirname(os.path.abspath(__file__))
+    out_path = os.path.join(here, "p2_chsh_reproduction_results.json")
+    with open(out_path, "w") as f:
         json.dump(out, f, indent=2)
     print("\n-> p2_chsh_reproduction_results.json written")

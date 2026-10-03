@@ -27,13 +27,14 @@ random samples. Second, |S| = 3.406 is *not* a supremum on *D* = 13.
 The construction is compared to the independent bipartite fusion-sector
 construction of Xu, Ye, and You, placing the values into a single
 Bell-operator-norm framework: from the bipartite Xu value |S| = 2.633 through
-the companion d₁ᵦ value |S| = 2.811 to the nonfactorized |S| = 3.406 reported
-here.
+the companion d₁ᵦ circuit-model value |S| = 2.733 with the standard Fibonacci
+F and R data (2.811 under a phase deformation of the R-matrix) to the nonfactorized
+|S| = 3.406 reported here.
 
 ## Contents
 
-This record is compiled from `main_v1.9.tex` (RevTeX 4-2). The compiled
-`main_v1.9.pdf` is included.
+This record is compiled from `main_v2.0.tex` (RevTeX 4-2). The compiled
+`main_v2.0.pdf` is included.
 
 **Reproduction code:**
 
@@ -59,6 +60,5 @@ This record is compiled from `main_v1.9.tex` (RevTeX 4-2). The compiled
 
 ## License
 
-This work is released under the
-[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
-license.
+- Paper, figures, and data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — see `LICENSE`
+- Source code (`*.py`): [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) — see `LICENSE-CODE`
