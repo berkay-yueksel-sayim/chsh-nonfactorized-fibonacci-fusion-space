@@ -4,6 +4,8 @@
 **ORCID:** [0009-0004-4993-7352](https://orcid.org/0009-0004-4993-7352)
 **DOI (concept, all versions):** [10.5281/zenodo.19601998](https://doi.org/10.5281/zenodo.19601998)
 
+> **Important — licensing:** paper, figures and data under CC BY 4.0; source code under the Apache License, Version 2.0. Earlier versions (before 2.0) have been withdrawn. Please read [IMPORTANT.md](IMPORTANT.md).
+
 ## Abstract
 
 We construct a sequential measurement protocol on the *n* = 8 Fibonacci-anyon
@@ -61,4 +63,5 @@ This record is compiled from `main_v2.0.tex` (RevTeX 4-2). The compiled
 ## License
 
 - Paper, figures, and data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — see `LICENSE`
-- Source code (`*.py`): [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) — see `LICENSE-CODE`
+- Source code (`*.py`): [Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0) — see `LICENSE-CODE`, `NOTICE` and `IMPORTANT.md`
+- All versions before 2.0 were released under earlier licence terms and have been withdrawn; version 2.0 and later use the licences above.
